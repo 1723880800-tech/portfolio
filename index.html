@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Yan Xinyu portfolio</title>
+<meta name="description" content="Yan Xinyu — portfolio. Filmmaking, interface design, photography and content operations." />
+<meta property="og:title" content="Yan Xinyu portfolio" />
+<meta property="og:description" content="Filmmaking · UI Design · Photography · Content Operations" />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23efebe3'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='58' fill='%232a2823' text-anchor='middle'%3EY%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <span class="preloader-mark">Yan Xinyu portfolio</span>
+    <span class="preloader-count" id="preloaderCount">0</span>
+  </div>
+  <div class="preloader-bar"><i id="preloaderBar"></i></div>
+</div>
+
+<div class="cursor" id="cursor"><span class="cursor-label" id="cursorLabel"></span></div>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <a class="brand" href="#cover" data-cursor="Top">
+    <span class="brand-mark">YX</span>
+    <span class="brand-name">Yan Xinyu</span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#about" data-cursor="Go">About</a>
+    <a href="#contents" data-cursor="Go">Contents</a>
+    <a href="#film" data-cursor="Go">Film</a>
+    <a href="#ui" data-cursor="Go">UI / Product</a>
+    <a href="#craft" data-cursor="Go">Craft</a>
+    <a href="#operations" data-cursor="Go">Operations</a>
+  </nav>
+  <a class="header-cta" href="#contact" data-cursor="Mail">
+    <span>Let's talk</span><i class="dot"></i>
+  </a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+</header>
+
+<main>
+
+<!-- ================================================================
+     COVER
+     ================================================================ -->
+<section class="cover" id="cover">
+  <div class="cover-bg"><img src="assets/cover-texture.jpg" alt="" data-parallax="0.12" /></div>
+  <div class="container cover-inner">
+    <p class="kicker reveal">Portfolio · 2026 — 2027</p>
+
+    <h1 class="cover-title reveal" data-delay="1">Yan Xinyu <em>portfolio</em></h1>
+
+    <div class="cover-foot">
+      <div class="cover-meta reveal" data-delay="3">
+        <span>Macau · China</span>
+        <span>Filmmaking · Cinematography · Editing</span>
+        <span>UI Design · Brand &amp; Editorial</span>
+        <span>Photography · Content Operations</span>
+      </div>
+      <p class="cover-note reveal" data-delay="4">
+        Journalism &amp; Communication — Macau University of Science and Technology.<br />
+        A portfolio in four chapters: moving image, interface design, craft and operations.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     ABOUT ME
+     ================================================================ -->
+<section class="slide slide-paper" id="about">
+  <div class="slide-bg"><img src="assets/about-bg.jpg" alt="" /></div>
+  <div class="container">
+    <header class="slide-head">
+      <span class="slide-num reveal">02</span>
+      <h2 class="slide-title reveal">About <em>Me</em></h2>
+      <p class="slide-lead reveal" data-delay="2">
+        Filmmaker and interface designer. I work across moving image, product design and content
+        operations — usually all three at once.
+      </p>
+    </header>
+
+    <div class="about-grid">
+      <div class="about-left">
+        <figure class="figure reveal" data-cursor="View">
+          <img src="assets/portrait.jpg" alt="Portrait of Yan Xinyu" />
+          <figcaption>Yan Xinyu · Macau</figcaption>
+        </figure>
+        <div class="edu reveal" data-delay="1">
+          <div class="row"><span class="row-label">Education</span><span class="row-value">Journalism &amp; Communication — Macau University of Science and Technology</span></div>
+          <div class="row"><span class="row-label">Application</span><span class="row-value">MACC1107920065 · Application 2027</span></div>
+        </div>
+      </div>
+
+      <div class="about-right">
+        <div class="block reveal" data-delay="1">
+          <h3 class="block-title">Skills</h3>
+          <ul class="check-list">
+            <li>Filmmaking · Directing · Cinematography · Editing</li>
+            <li>UI Design · Brand &amp; Editorial Design · Portrait Photography</li>
+            <li>Content Writing · Social Media Operations · AI-assisted Production</li>
+          </ul>
+        </div>
+        <div class="block reveal" data-delay="2">
+          <h3 class="block-title">Tools</h3>
+          <ul class="check-list">
+            <li>CapCut · Premiere Pro</li>
+            <li>Photoshop · Adobe XD · Figma</li>
+            <li>AI design tools</li>
+          </ul>
+        </div>
+        <div class="block reveal" data-delay="3">
+          <h3 class="block-title">Work experience</h3>
+          <div class="exp-list">
+            <div class="exp">
+              <span class="exp-date">2026.05 — 2026.08</span>
+              <div><h4>Content Operations</h4><p>Shenzhen Purcotton Technology Co., Ltd.</p></div>
+            </div>
+            <div class="exp">
+              <span class="exp-date">2026.01 — 2026.03</span>
+              <div><h4>Freelance Portrait Photographer &amp; Operator</h4><p>Portrait, cosplay and stage commissions; independent account operations.</p></div>
+            </div>
+            <div class="exp">
+              <span class="exp-date">2025.06 — 2025.08</span>
+              <div><h4>E-commerce Assistant</h4><p>Shanghai Orient Securities Asset Management Co., Ltd.</p></div>
+            </div>
+            <div class="exp">
+              <span class="exp-date">2024.06 — 2024.08</span>
+              <div><h4>New Media Intern</h4><p>Traffic Radio Department, Hunan People's Radio Station.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     CONTENTS
+     ================================================================ -->
+<section class="slide slide-contents" id="contents">
+  <div class="slide-bg"><img src="assets/contents-bg.jpg" alt="" /></div>
+  <div class="container">
+    <header class="slide-head">
+      <span class="slide-num reveal">03</span>
+      <h2 class="slide-title reveal">Contents</h2>
+    </header>
+
+    <ol class="toc reveal" data-delay="1">
+      <li><span class="toc-num">01</span><span class="toc-name">Film &amp; Moving Image</span><span class="toc-sub">Featured Film Showcase · Creative Statement</span></li>
+      <li><span class="toc-num">02</span><span class="toc-name">UI Design</span><span class="toc-sub">Interface Showcase · Background research</span></li>
+      <li><span class="toc-num">03</span><span class="toc-name">Photography &amp; Product Design</span><span class="toc-sub">Portrait / Stage shots · Blind-box series design</span></li>
+      <li><span class="toc-num">04</span><span class="toc-name">Operation experience</span><span class="toc-sub">Self-media account · Community operation</span></li>
+    </ol>
+
+    <div class="toc-strip">
+      <figure class="figure reveal" data-cursor="View"><img src="assets/film-muse-hero.jpg" alt="MUSE film still" /><figcaption>MUSE</figcaption></figure>
+      <figure class="figure reveal" data-delay="1" data-cursor="View"><img src="assets/film-family-hero.jpg" alt="A Chinese Family in the Philippines still" /><figcaption>A Chinese Family in the Philippines</figcaption></figure>
+      <figure class="figure reveal" data-delay="2" data-cursor="View"><img src="assets/film-iss-hero.jpg" alt="It Is Said film still" /><figcaption>It Is Said</figcaption></figure>
+      <figure class="figure reveal" data-delay="3" data-cursor="View"><img src="assets/film-index-1.jpg" alt="Film still" /><figcaption>ZHUBEN</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     01 FILM & MOVING IMAGE
+     ================================================================ -->
+<section class="slide" id="film">
+  <div class="container">
+    <header class="slide-head">
+      <span class="slide-num reveal">01</span>
+      <h2 class="slide-title reveal">Film &amp;<br /><em>Moving Image</em></h2>
+      <p class="slide-lead reveal" data-delay="2">
+        Four films across brand, narrative and public-relations work — each written, shot and edited
+        by me, from concept through final cut.
+      </p>
+    </header>
+
+    <div class="showcase">
+      <div class="show-row reveal">
+        <figure class="figure fig-s" data-cursor="View"><img src="assets/zhuben-1.jpg" alt="ZHUBEN brand film still" /></figure>
+        <div class="show-meta">
+          <span class="show-idx">01</span>
+          <h3 class="show-title">ZHUBEN</h3>
+          <p class="show-sub">Herbal cleansing water · brand film · 2025 · 30s</p>
+          <p class="show-note">Director, cinematographer; lighting and framing. Team of 2, my share ≈ 60%.</p>
+          <a class="link-out" href="https://www.bilibili.com/video/BV1hV4bznEJK/?share_source=copy_web" target="_blank" rel="noopener" data-cursor="Watch">Watch on Bilibili ↗</a>
+        </div>
+      </div>
+      <div class="show-row reveal">
+        <figure class="figure fig-s" data-cursor="View"><img src="assets/film-muse-hero.jpg" alt="MUSE film still" /></figure>
+        <div class="show-meta">
+          <span class="show-idx">02</span>
+          <h3 class="show-title">MUSE</h3>
+          <p class="show-sub">Narrative short · 2025 · 12min</p>
+          <p class="show-note">Director, screenwriter, cinematographer, editor. Team of 6, my share ≈ 70%.</p>
+          <a class="link-out" href="https://b23.tv/NfDEDqC" target="_blank" rel="noopener" data-cursor="Watch">Watch on Bilibili ↗</a>
+        </div>
+      </div>
+      <div class="show-row reveal">
+        <figure class="figure fig-s" data-cursor="View"><img src="assets/film-family-hero.jpg" alt="A Chinese Family in the Philippines film still" /></figure>
+        <div class="show-meta">
+          <span class="show-idx">03</span>
+          <h3 class="show-title">A Chinese Family in the Philippines</h3>
+          <p class="show-sub">Cross-cultural situational short · 2026 · 9min</p>
+          <p class="show-note">Director, cinematographer, editor. Team of 6, my share ≈ 70%.</p>
+          <a class="link-out" href="https://b23.tv/9RZm0Pq" target="_blank" rel="noopener" data-cursor="Watch">Watch on Bilibili ↗</a>
+        </div>
+      </div>
+      <div class="show-row reveal">
+        <figure class="figure fig-s" data-cursor="View"><img src="assets/film-iss-hero.jpg" alt="It Is Said film still" /></figure>
+        <div class="show-meta">
+          <span class="show-idx">04</span>
+          <h3 class="show-title">It Is Said</h3>
+          <p class="show-sub">Public-relation film · 2024 · 3min</p>
+          <p class="show-note">Director, screenwriter. Team of 6, my share ≈ 70%.</p>
+          <a class="link-out" href="https://b23.tv/DWEnIrZ" target="_blank" rel="noopener" data-cursor="Watch">Watch on Bilibili ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Featured film: ZHUBEN ===== -->
+    <article class="film">
+      <header class="film-head">
+        <span class="film-num reveal">01</span>
+        <h3 class="film-title reveal">ZHUBEN</h3>
+        <p class="film-meta reveal" data-delay="1">Botanical skincare commercial film · 2025 · 30 seconds</p>
+      </header>
+      <figure class="figure figure-hero reveal" data-cursor="View">
+        <img src="assets/zhuben-3.jpg" alt="ZHUBEN brand film — sunflower material study" />
+        <figcaption>Highlight the pure, gentle essence of the Zhuben makeup remover through flowing light and layered illumination</figcaption>
+      </figure>
+      <div class="film-grid">
+        <div class="film-shots">
+          <figure class="figure reveal" data-cursor="View"><img src="assets/zhuben-2.jpg" alt="Botanical macro study" /><figcaption>Botanical macro study</figcaption></figure>
+          <figure class="figure reveal" data-delay="1" data-cursor="View"><img src="assets/zhuben-1.jpg" alt="ZHUBEN product bottle in water" /><figcaption>Product &amp; brand essence</figcaption></figure>
+          <figure class="figure reveal" data-delay="2" data-cursor="View"><img src="assets/zhuben-4.jpg" alt="Water lily macro study" /><figcaption>Ingredient visualisation</figcaption></figure>
+        </div>
+        <aside class="film-notes reveal" data-delay="2">
+          <div class="note"><h4>Ingredient visualisation</h4><p>Dynamic representation of the formula composition, clearly conveying the ingredient profile.</p></div>
+          <div class="note"><h4>Light &amp; shadow narrative</h4><p>Playing with shifting light and shadow to create a translucent texture and enhance visual layering.</p></div>
+          <div class="note"><h4>Brand essence</h4><p>Highlighting the pure, gentle essence of the Zhuben makeup remover through flowing light and layered illumination.</p></div>
+          <div class="note"><h4>Role</h4><p>Director, cinematographer; lighting and framing. Team of 2, my share ≈ 60%.</p></div>
+          <a class="link-out" href="https://www.bilibili.com/video/BV1hV4bznEJK/?share_source=copy_web" target="_blank" rel="noopener" data-cursor="Watch">Watch on Bilibili ↗</a>
+        </aside>
+      </div>
+    </article>
+
+    <!-- ===== Featured film: MUSE ===== -->
+    <article class="film">
+      <header class="film-head">
+        <span class="film-num reveal">02</span>
+        <h3 class="film-title reveal">MUSE</h3>
+        <p class="film-meta reveal" data-delay="1">Narrative short · 2025 · 12 minutes</p>
+      </header>
+      <figure class="figure figure-hero reveal" data-cursor="View">
+        <img src="assets/film-muse-hero.jpg" alt="MUSE — soft-focus title still" />
+        <figcaption>Adapted from a beloved musical — a timid young writer must shed his inner muse</figcaption>
+      </figure>
+      <div class="film-grid">
+        <div class="film-shots two">
+          <figure class="figure reveal" data-cursor="View"><img src="assets/muse-still.jpg" alt="Character facing a mirror" /><figcaption>The mirror motif — splitting personality and conflict</figcaption></figure>
+          <figure class="figure reveal" data-delay="1" data-cursor="View"><img src="assets/muse-motif.jpg" alt="Calligraphy motif" /><figcaption>Motif study</figcaption></figure>
+        </div>
+        <aside class="film-notes reveal" data-delay="2">
+          <div class="note"><h4>Logline</h4><p>A timid young writer, mistaken for a woman by his idolised author, must shed his inner muse — who has stolen his voice and identity — to meet his true self.</p></div>
+          <div class="note"><h4>Creative statement</h4><p>My interest in creative adaptation grew while leading MUSE. Since the original relied on music and stagecraft for emotion, we preserved its central character twist and rebuilt the narrative visually through framing, match cuts and editing. Poetic lines were rewritten into natural dialogue; the protagonist's personality split is externalised through the mirror motif, and the ritualistic act of smashing the mirror symbolises the disappearance of the second personality.</p></div>
+          <div class="note"><h4>Role</h4><p>Director, screenwriter, cinematographer, editor. Team of 6, my share ≈ 70%.</p></div>
+          <a class="link-out" href="https://b23.tv/NfDEDqC" target="_blank" rel="noopener" data-cursor="Watch">Watch on Bilibili ↗</a>
+        </aside>
+      </div>
+    </article>
+
+    <!-- ===== Featured film: A Chinese Family in the Philippines ===== -->
+    <article class="film">
+      <header class="film-head">
+        <span class="film-num reveal">03</span>
+        <h3 class="film-title reveal">A Chinese Family in the Philippines</h3>
+        <p class="film-meta reveal" data-delay="1">Cross-cultural situational short · 2026 · 9 minutes</p>
+      </header>
+      <figure class="figure figure-hero reveal" data-cursor="View">
+        <img src="assets/film-family-hero.jpg" alt="A Chinese Family in the Philippines — title still" />
+        <figcaption>Everyday scenes, unexpected clashes, small warmth</figcaption>
+      </figure>
+      <div class="film-grid">
+        <div class="film-shots">
+          <figure class="figure reveal" data-cursor="View"><img src="assets/fam-still-1.jpg" alt="Still from the film" /><figcaption>Variety-show editing — snappy cuts, comic timing</figcaption></figure>
+          <figure class="figure reveal" data-delay="1" data-cursor="View"><img src="assets/fam-still-2.jpg" alt="Still from the film" /><figcaption>Local-inspired soundtrack</figcaption></figure>
+          <figure class="figure reveal" data-delay="2" data-cursor="View"><img src="assets/fam-still-3.jpg" alt="Still from the film" /><figcaption>Rhythm-driven pacing</figcaption></figure>
+        </div>
+        <aside class="film-notes reveal" data-delay="2">
+          <div class="note"><h4>Synopsis</h4><p>A Chinese family relocates to the Philippines and, as they settle into local life, encounters a series of cultural clashes — from laugh-out-loud misunderstandings to heartwarming moments of connection. With lighthearted humour, the film invites audiences to discover Filipino culture through everyday scenes.</p></div>
+          <div class="note"><h4>Role</h4><p>Director, cinematographer, editor. Team of 6, my share ≈ 70%.</p></div>
+          <a class="link-out" href="https://b23.tv/9RZm0Pq" target="_blank" rel="noopener" data-cursor="Watch">Watch on Bilibili ↗</a>
+        </aside>
+      </div>
+    </article>
+
+    <!-- ===== Featured film: It Is Said ===== -->
+    <div class="iss-dark">
+      <article class="film">
+        <header class="film-head">
+          <span class="film-num reveal">04</span>
+          <h3 class="film-title reveal">It Is Said</h3>
+          <p class="film-meta reveal" data-delay="1">Public-relation film · 2024 · 3 minutes</p>
+        </header>
+
+        <p class="iss-quote reveal" data-delay="1">“Do not fall into the Möbius strip of gossip.”</p>
+
+        <div class="iss-grid">
+          <figure class="iss-cell reveal" data-cursor="View">
+            <img src="assets/iss-still-2.jpg" alt="It Is Said — the infected spreading the rumour" />
+          </figure>
+          <figure class="iss-cell reveal" data-delay="1" data-cursor="View">
+            <img src="assets/iss-still-1.jpg" alt="It Is Said — the rumour turned back on the spreader" />
+          </figure>
+          <figure class="iss-cell reveal" data-delay="2" data-cursor="View">
+            <img src="assets/iss-still-3.jpg" alt="It Is Said — behind the thin film" />
+          </figure>
+          <figure class="iss-cell reveal" data-delay="3" data-cursor="View">
+            <img src="assets/iss-still-4.jpg" alt="It Is Said — the final confrontation with the rumour" />
+          </figure>
+          <div class="iss-mark" aria-hidden="true"><img src="assets/iss-symbol.svg" alt="" /></div>
+        </div>
+
+        <div class="iss-notes">
+          <div class="note reveal"><h4>Synopsis</h4><p>Drawing on rumour propagation models, the film centres on an infected protagonist and their psychological journey amid self-doubt and struggle, tracing the polar reversal between the infected and the spreader.</p></div>
+          <div class="note reveal" data-delay="1"><h4>Creative symbols &amp; motifs</h4><p><strong>Thin film</strong> — a translucent membrane separates the protagonist's inner world from reality; tearing through it marks her final confrontation with the rumour. <strong>Möbius strip</strong> — its endless loop mirrors the self-replicating spread of malicious gossip; breaking the cycle carries the film's stance against infinite rumour circulation.</p></div>
+          <div class="note reveal" data-delay="2"><h4>Role</h4><p>Director, screenwriter. Team of 6, my share ≈ 70%.</p></div>
+        </div>
+
+        <a class="link-out iss-link reveal" href="https://b23.tv/DWEnIrZ" target="_blank" rel="noopener" data-cursor="Watch">Watch on Bilibili ↗</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     02 UI DESIGN
+     ================================================================ -->
+<section class="slide slide-paper" id="ui">
+  <div class="container">
+    <header class="slide-head">
+      <span class="slide-num reveal">02</span>
+      <h2 class="slide-title reveal">UI <em>Design</em></h2>
+      <p class="slide-lead reveal" data-delay="2">
+        Two self-initiated products: a carpool app built from student research, and a venue-view
+        community for live audiences.
+      </p>
+    </header>
+
+    <!-- JoyRide -->
+    <article class="case">
+      <header class="case-head">
+        <span class="case-idx reveal">01</span>
+        <h3 class="case-title reveal"><span class="app-icon"><img src="assets/joyride-icon.png" alt="JoyRide app icon" /></span>JoyRide <span class="thin">(Letupin)</span></h3>
+        <p class="case-sub reveal" data-delay="1">Carpool social app for university students in Macau</p>
+      </header>
+      <div class="case-grid">
+        <div class="case-shots">
+          <figure class="figure shot reveal" data-cursor="View"><img src="assets/joyride-1.jpg" alt="JoyRide interface" /><figcaption>Ride matching</figcaption></figure>
+          <figure class="figure shot reveal" data-delay="1" data-cursor="View"><img src="assets/joyride-2.jpg" alt="JoyRide interface" /><figcaption>Group chat</figcaption></figure>
+          <figure class="figure shot reveal" data-delay="2" data-cursor="View"><img src="assets/joyride-3.jpg" alt="JoyRide interface" /><figcaption>Split payment</figcaption></figure>
+          <figure class="figure shot reveal" data-delay="3" data-cursor="View"><img src="assets/joyride-4.jpg" alt="JoyRide interface" /><figcaption>Community feed</figcaption></figure>
+        </div>
+        <aside class="case-notes reveal" data-delay="2">
+          <div class="note"><h4>Survey research</h4><p>Distributed questionnaires to Macau university students to map real carpooling needs and ride-sharing habits.</p></div>
+          <div class="note"><h4>Key pain points</h4><p>Fragmented ride matching, weak social connection among peers, and cumbersome group split payments.</p></div>
+          <div class="note"><h4>UI design</h4><p>Insights translated into user flows, interface design and microcopy — by Figma + AI tools.</p></div>
+          <div class="note"><h4>Promotion</h4><p>Personal project public-account promotion reached a <strong>63% conversion rate</strong>.</p></div>
+          <div class="note"><h4>My role</h4><p>UI flow, interface design, Figma + AI tools. Team of 4, my share ≈ 60%.</p></div>
+        </aside>
+      </div>
+    </article>
+
+    <!-- Liveye -->
+    <article class="case">
+      <header class="case-head">
+        <span class="case-idx reveal">02</span>
+        <h3 class="case-title reveal"><span class="app-icon"><img src="assets/liveye-mark.jpg" alt="Liveye app icon" /></span>Liveye</h3>
+        <p class="case-sub reveal" data-delay="1">Venue view app · seat-view community for theatres, stadiums and livehouses</p>
+      </header>
+      <div class="case-grid">
+        <div class="case-shots">
+          <figure class="figure shot reveal" data-cursor="View"><img src="assets/liveye-1.jpg" alt="Liveye interface" /><figcaption>Interface showcase</figcaption></figure>
+          <figure class="figure shot reveal" data-delay="1" data-cursor="View"><img src="assets/liveye-2.jpg" alt="Liveye interface" /><figcaption>Browse venues</figcaption></figure>
+          <figure class="figure shot reveal" data-delay="2" data-cursor="View"><img src="assets/liveye-3.jpg" alt="Liveye interface" /><figcaption>Compare sightlines</figcaption></figure>
+          <figure class="figure shot reveal" data-delay="3" data-cursor="View"><img src="assets/liveye-4.jpg" alt="Liveye app screen" /><figcaption>Live product — audience view</figcaption></figure>
+          <figure class="figure shot reveal" data-delay="4" data-cursor="View"><img src="assets/liveye-5.jpg" alt="Liveye app screen" /><figcaption>Live product — seat view posts</figcaption></figure>
+        </div>
+        <aside class="case-notes reveal" data-delay="2">
+          <div class="note"><h4>Inspiration</h4><p>Born from a personal love of theatre and everyday observation of live audiences.</p></div>
+          <div class="note"><h4>Pain points</h4><p>Opaque sightline information when booking; difficulty predicting the actual stage view.</p></div>
+          <div class="note"><h4>Concept</h4><p>A community for sharing real seat views and reviews to guide ticket-buying decisions.</p></div>
+          <div class="note"><h4>Design outcome</h4><p>The concept was developed into an interactive prototype through full UI design in Adobe XD.</p></div>
+          <div class="note"><h4>My role</h4><p>Independent UI design in Adobe XD.</p></div>
+        </aside>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================================================================
+     03 PHOTOGRAPHY & PRODUCT DESIGN
+     ================================================================ -->
+<section class="slide" id="craft">
+  <div class="container">
+    <header class="slide-head">
+      <span class="slide-num reveal">03</span>
+      <h2 class="slide-title reveal">Photography &amp;<br /><em>Product Design</em></h2>
+      <p class="slide-lead reveal" data-delay="2">
+        Freelance portrait, cosplay and stage photography, plus an original brick-toy character
+        series for a campus gelato brand.
+      </p>
+    </header>
+
+    <div class="craft-grid">
+      <div class="craft-col">
+        <figure class="figure reveal" data-cursor="View"><img src="assets/photo-1.jpg" alt="Cosplay portrait" /><figcaption>Portrait / cosplay shoot</figcaption></figure>
+        <figure class="figure reveal" data-delay="1" data-cursor="View"><img src="assets/photo-2.jpg" alt="Stage performance" /><figcaption>Stage shots</figcaption></figure>
+      </div>
+      <div class="craft-col">
+        <figure class="figure reveal" data-delay="2" data-cursor="View"><img src="assets/photo-3.jpg" alt="Editorial portrait" /><figcaption>Editorial portraiture</figcaption></figure>
+        <figure class="figure reveal" data-delay="3" data-cursor="View"><img src="assets/photo-5.jpg" alt="Costume portrait" /><figcaption>Character &amp; costume work</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="blindbox">
+      <header class="blindbox-head reveal">
+        <h3>Campus Gelato Blind-Box Series</h3>
+        <p>Original brick-toy character series for a campus gelato brand — designed around student
+        preference, with JiMeng AI used in the design process.</p>
+      </header>
+      <div class="blindbox-grid">
+        <figure class="figure reveal" data-cursor="View"><img src="assets/photo-4.jpg" alt="Brick-toy character with MUST CHILL lettering" /><figcaption>DiDaDo</figcaption></figure>
+        <figure class="figure reveal" data-delay="1" data-cursor="View"><img src="assets/photo-6.jpg" alt="Brick-toy dog" /><figcaption>Blind-box figure</figcaption></figure>
+        <figure class="figure reveal" data-delay="2" data-cursor="View"><img src="assets/photo-7.jpg" alt="Brick-toy dog figure" /><figcaption>Blind-box figure</figcaption></figure>
+        <figure class="figure reveal" data-delay="3" data-cursor="View"><img src="assets/photo-8.jpg" alt="Brick-toy dog with tree" /><figcaption>Blind-box figure</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     04 OPERATIONS
+     ================================================================ -->
+<section class="slide slide-dark" id="operations">
+  <div class="container">
+    <header class="slide-head">
+      <span class="slide-num reveal">04</span>
+      <h2 class="slide-title reveal">Operation<br /><em>Experience</em></h2>
+      <p class="slide-lead reveal" data-delay="2">
+        Audience work is design work — topic selection, editing, publishing, review and iteration.
+      </p>
+    </header>
+
+    <div class="stat-row">
+      <div class="stat reveal"><span class="stat-num" data-count="250" data-suffix="k+">0</span><span class="stat-label">Top single post on a musical-theatre Xiaohongshu account</span></div>
+      <div class="stat reveal" data-delay="1"><span class="stat-num" data-count="360" data-suffix="k+">0</span><span class="stat-label">Cumulative account reach across the content lifecycle</span></div>
+      <div class="stat reveal" data-delay="2"><span class="stat-num" data-count="7.1" data-suffix="%">0</span><span class="stat-label">Private-domain conversion during the Purcotton 618 campaign</span></div>
+      <div class="stat reveal" data-delay="3"><span class="stat-num" data-count="2.69" data-prefix="RMB " data-suffix="M">0</span><span class="stat-label">618 campaign sales</span></div>
+    </div>
+
+    <div class="ops-grid">
+      <article class="ops-item reveal">
+        <figure class="figure ops-figure" data-cursor="View">
+          <img src="assets/ops-account.jpg" alt="Xiaohongshu account content" />
+          <figcaption>Independent Xiaohongshu account — musical theatre vertical</figcaption>
+        </figure>
+        <div class="ops-text">
+          <h4 class="ops-label">Self-media account</h4>
+          <p>A musical-theatre vertical run independently: topic selection, editing, publishing, review and iteration — covering show reviews, curtain calls and rehearsal notes.</p>
+        </div>
+      </article>
+
+      <article class="ops-item reveal" data-delay="1">
+        <figure class="figure ops-figure" data-cursor="View">
+          <img src="assets/ops-poster.jpg" alt="Purcotton 618 campaign feature poster" />
+          <figcaption>Purcotton — 618 campaign feature poster</figcaption>
+        </figure>
+        <div class="ops-text">
+          <h4 class="ops-label">Community operation</h4>
+          <p>Purcotton content operations intern — contributing to the planning of the feature poster, building a scenario-driven narrative through copywriting that links visual design with thematic expression.</p>
+          <p class="ops-result"><span>Result</span>618 campaign: private-domain conversion 7.1% · sales RMB 2.69 million.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     CONTACT
+     ================================================================ -->
+<section class="contact" id="contact">
+  <div class="container">
+    <p class="kicker reveal">Thank you for reviewing my portfolio</p>
+    <h2 class="contact-title reveal">Yan Xinyu</h2>
+    <div class="contact-grid">
+      <a class="contact-mail reveal" href="mailto:13075937187@163.com" data-cursor="Mail">13075937187@163.com</a>
+      <div class="contact-side reveal" data-delay="1">
+        <span>Films</span>
+        <a href="https://www.bilibili.com/video/BV1hV4bznEJK/?share_source=copy_web" target="_blank" rel="noopener">ZHUBEN ↗</a>
+        <a href="https://b23.tv/NfDEDqC" target="_blank" rel="noopener">MUSE ↗</a>
+        <a href="https://b23.tv/9RZm0Pq" target="_blank" rel="noopener">A Chinese Family in the Philippines ↗</a>
+        <a href="https://b23.tv/DWEnIrZ" target="_blank" rel="noopener">It Is Said ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span class="footer-name">Yan Xinyu portfolio</span>
+    <span class="footer-note">Filmmaking · UI Design · Photography · Operations · Macau</span>
+    <a class="footer-top" href="#cover" data-cursor="Top">Back to top ↑</a>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">←</button>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next">→</button>
+  <figure class="lb-figure">
+    <img id="lbImage" src="" alt="" />
+    <figcaption id="lbCaption"></figcaption>
+  </figure>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
