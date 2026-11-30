@@ -4,12 +4,38 @@ Single-page portfolio site for **Yan Xinyu (严鑫雨)**, built from the *HKU MA
 
 **Live site:** https://1723880800-tech.github.io/portfolio/
 
+Static, build-free site — deployed from this repository by GitHub Pages (branch `main`,
+root) and mirrored to Cloudflare Pages.
+
 ---
 
 ## Stack
 
-- Static HTML + CSS + vanilla JavaScript — no build step, no dependencies
-- GitHub Pages, deployed from the `main` branch (root)
+- Static HTML + CSS + vanilla JavaScript — no build step, no dependencies, no server side
+- All asset paths are relative, so the site runs from a domain root or a sub-path
+
+## Cloudflare Pages configuration
+
+| Setting | Value |
+| ------- | ----- |
+| Framework preset | None |
+| Build command | *(leave empty)* |
+| Build output directory | `/` |
+| Production branch | `main` |
+| Root directory | *(leave empty)* |
+
+Because there is no bundler, the repository root **is** the published directory.
+
+## Updating the site
+
+```bash
+git add -A && git commit -m "update site" && git push origin main
+```
+
+The push triggers a new deploy on both GitHub Pages and Cloudflare Pages.
+Editing `index.html`, `styles.css` or `script.js` never touches `assets/`; the
+`Publish Portfolio` workflow only syncs the image folder, so hand edits to the
+markup are safe.
 
 ## Structure
 
